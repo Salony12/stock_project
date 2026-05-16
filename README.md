@@ -120,3 +120,4 @@ stock-mlops-vscode/
 | PERIOD   | 2y      | .vscode/settings.json |
 | TEST_SIZE| 60      | src/pipeline.py Config class |
 | SEQ_LEN  | 20      | src/pipeline.py Config class |
+# stock_project
