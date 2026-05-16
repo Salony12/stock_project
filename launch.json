@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Pipeline",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/pipeline.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run FastAPI",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["api.app:app", "--reload", "--port", "8000"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Run Tests",
+      "type": "python",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["tests/", "-v"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
